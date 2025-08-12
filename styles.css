@@ -1,0 +1,76 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f2fbfc;
+    border-collapse: collapse;
+    margin: 10px;
+    padding: 0;
+}
+#navegacion {
+
+    width: 500px;
+    margin: left auto;
+     
+}
+nav a {
+    background-color: rgba(164, 192, 219, 0.404);
+    border-radius: 5px;
+    display: inline-block;
+    color: #3b477e;
+    padding: 7px 14px;
+    text-decoration: none;
+    
+}
+#tabla1 {
+    
+    margin: center;
+    border-collapse: collapse;
+    width: 50%;
+    border: 1px solid #2e2c2c;
+}
+#tabla1 th, #tabla1 td {
+    
+    border: 1px solid #2e2c2c;
+    border-collapse: collapse;
+    padding: 8px;
+    text-align: center;
+}
+#tabla2 {
+    
+    margin: center;
+    border-collapse: collapse;
+    width: 50%;
+    border: 1px solid #2e2c2c;
+}
+
+#tabla3 {
+    
+    margin: center;
+    border-collapse: collapse;
+    width: 50%;
+    border: 1px solid #2e2c2c;
+}
+#tabla4 {
+    
+    margin: center;
+    border-collapse: collapse;
+    width: 50%;
+    border: 1px solid #2e2c2c;
+}
+#tabla5 {
+    
+    margin: center;
+    border-collapse: collapse;
+    width: 50%;
+    border: 1px solid #2e2c2c;
+}
+tr, td {
+    color: #111010;
+    border: 1px solid #2e2c2c;
+    border-collapse: collapse;
+    padding: 20px;
+    text-align: center;
+}
+#listaColores {
+    border-collapse: collapse;
+    width: 50%;
+} 
